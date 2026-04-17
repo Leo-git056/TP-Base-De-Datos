@@ -22,7 +22,7 @@ El modelo se divide en entidades principales como:
 2. **Pedidos y Servicios:** Relación entre el tipo de servicio solicitado y la operadora responsable.
 3. **Visitas y Resultados:** Registro del trabajo de campo y su efectividad.
 
-   
+   [Diagrama Entidad Relación](./diagramacorreccion.png)
 
 ## 🔍 Consultas SQL de Ejemplo
 El sistema permite realizar análisis de datos tales como:
